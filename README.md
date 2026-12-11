@@ -1,4 +1,4 @@
-# Sweety - Blood Glucose Tracker
+﻿# Sweety - Blood Glucose Tracker
 
 A full-stack web app where each user records blood glucose readings (mg/dL) in four daily slots and views daily, month-to-date and previous-month reports.
 
@@ -17,31 +17,31 @@ A full-stack web app where each user records blood glucose readings (mg/dL) in f
 
 ```
 sweety/
-├── README.md
-├── .gitignore
-├── server/
-│   ├── package.json
-│   ├── .env.example
-│   ├── db/migrations/001_init.sql      # tables, constraints, future-date trigger
-│   ├── scripts/
-│   │   ├── migrate.js                  # applies the SQL migrations (uses pg)
-│   │   ├── seed.js                     # demo user + sample readings
-│   │   └── smoke-test.js               # automated API checks
-│   └── src/
-│       ├── index.js                    # Express app, CORS, error handler
-│       ├── db.js                       # pg connection pool
-│       ├── dates.js                    # date helpers (plain YYYY-MM-DD strings)
-│       ├── validation.js               # input validation
-│       ├── asyncHandler.js
-│       ├── middleware/auth.js          # JWT check
-│       └── routes/ (auth.js, readings.js, reports.js)
-└── client/
-    ├── package.json, vite.config.js, index.html, .env.example
-    └── src/
-        ├── main.jsx, App.jsx, api.js, utils.js, styles.css
-        ├── auth/AuthContext.jsx
-        ├── pages/ (Login.jsx, Signup.jsx, Dashboard.jsx)
-        └── components/ (ReadingForm.jsx, ReadingList.jsx, Reports.jsx)
+â”œâ”€â”€ README.md
+â”œâ”€â”€ .gitignore
+â”œâ”€â”€ server/
+â”‚   â”œâ”€â”€ package.json
+â”‚   â”œâ”€â”€ .env.example
+â”‚   â”œâ”€â”€ db/migrations/001_init.sql      # tables, constraints, future-date trigger
+â”‚   â”œâ”€â”€ scripts/
+â”‚   â”‚   â”œâ”€â”€ migrate.js                  # applies the SQL migrations (uses pg)
+â”‚   â”‚   â”œâ”€â”€ seed.js                     # demo user + sample readings
+â”‚   â”‚   â””â”€â”€ smoke-test.js               # automated API checks
+â”‚   â””â”€â”€ src/
+â”‚       â”œâ”€â”€ index.js                    # Express app, CORS, error handler
+â”‚       â”œâ”€â”€ db.js                       # pg connection pool
+â”‚       â”œâ”€â”€ dates.js                    # date helpers (plain YYYY-MM-DD strings)
+â”‚       â”œâ”€â”€ validation.js               # input validation
+â”‚       â”œâ”€â”€ asyncHandler.js
+â”‚       â”œâ”€â”€ middleware/auth.js          # JWT check
+â”‚       â””â”€â”€ routes/ (auth.js, readings.js, reports.js)
+â””â”€â”€ client/
+    â”œâ”€â”€ package.json, vite.config.js, index.html, .env.example
+    â””â”€â”€ src/
+        â”œâ”€â”€ main.jsx, App.jsx, api.js, utils.js, styles.css
+        â”œâ”€â”€ auth/AuthContext.jsx
+        â”œâ”€â”€ pages/ (Login.jsx, Signup.jsx, Dashboard.jsx)
+        â””â”€â”€ components/ (ReadingForm.jsx, ReadingList.jsx, Reports.jsx)
 ```
 
 ## Prerequisites
@@ -107,7 +107,7 @@ cd server
 npm run test:api
 ```
 
-It creates two temporary users and prints PASS or FAIL for about 35 checks: signup/login, protected routes, all validation rules, edit/delete, cross-user access (404), and report numbers.
+It creates two temporary users and prints PASS or FAIL for 32 automated checks: signup/login, protected routes, all validation rules, edit/delete, cross-user access (404), and report numbers.
 
 ### Manual UI checklist
 
@@ -169,3 +169,5 @@ Slot values: `morning`, `after_breakfast`, `after_lunch`, `after_dinner`.
 - Pagination and a history or chart view
 - Per-user timezone setting
 - Docker setup and a deployed demo
+
+
